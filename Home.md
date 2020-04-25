@@ -20,9 +20,9 @@ Yes sure, write an issue and I'll be happy to fix or improve this plugin.
 
 - Which features are planned?
   - an option to change project tree layout to change from Build System view to File System view.
-  - allow user to customize generated machine files, see #1.
-  - several locator commands, see #2.
-  - handle cross compilation for both OS and bare metal MCU, see #3.
+  - allow user to customize generated machine files, see [#1](https://github.com/jeandet/qt-creator/issues/1).
+  - several locator commands, see [#2](https://github.com/jeandet/qt-creator/issues/2).
+  - handle cross compilation for both OS and bare metal MCU, see [#3](https://github.com/jeandet/qt-creator/issues/3).
   - some integration of wrap, I've no clear plans yet...
 
 - which features I won't implement?
