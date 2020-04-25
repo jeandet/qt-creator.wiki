@@ -8,6 +8,9 @@ Clone this repository and checkout mesonbuild-plugin branch then follow regular 
 - Are there any binaries?
 Yes, you can test this plugin by downloading one of the available binaries [here](https://github.com/jeandet/qt-creator/actions), just pick the latest build.
 
+- I followed one of the previous step but don't any meson support in Qt Creator?
+That's normal, since this plugin is experimental it's disabled by default, you have to enable Meson build plugin in Qt Creator plugins settings.
+
 - Can I ask for features or complain about bugs?
 Yes sure, write an issue and I'll be happy to fix or improve this plugin. 
 
