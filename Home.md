@@ -26,5 +26,5 @@ Yes sure, write an issue and I'll be happy to fix or improve this plugin.
   - some integration of wrap, I've no clear plans yet...
 
 - which features I won't implement?
-  - a meson file parser, this takes too much time and is really hard to do well, since Qt Creator is compatible with [LPS](https://langserver.org/) a parser could be written as independent project that all IDE could use.
+  - a meson file parser, this takes too much time and is really hard to do well, since Qt Creator is compatible with [LSP](https://langserver.org/) a parser could be written as independent project that all IDE could use.
   - maybe others I don't know yet...
